@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghalib Ki Baithak Cafe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:#faf7f2;
+  color:#333;
+}
+header{
+  background:#f3efe8;
+  padding:30px 20px;
+  text-align:center;
+}
+header img{
+  width:120px;
+  margin-bottom:10px;
+}
+header h1{
+  font-family:'Playfair Display', serif;
+  font-size:38px;
+  margin:0;
+}
+header p{
+  font-family:'Noto Nastaliq Urdu', serif;
+  font-size:22px;
+  margin-top:8px;
+}
+section{
+  padding:50px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+h2{
+  font-family:'Playfair Display', serif;
+  font-size:32px;
+  margin-bottom:20px;
+  text-align:center;
+}
+.menu{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.menu-item{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  text-align:center;
+}
+.urdu{
+  font-family:'Noto Nastaliq Urdu', serif;
+  font-size:18px;
+}
+.booking-form{
+  max-width:500px;
+  margin:auto;
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+.booking-form input{
+  width:100%;
+  padding:12px;
+  margin-bottom:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+.booking-form button{
+  width:100%;
+  padding:14px;
+  background:#4caf50;
+  color:white;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+}
+.contact{
+  text-align:center;
+  background:#f3efe8;
+  border-radius:12px;
+  padding:40px 20px;
+}
+.contact a{
+  display:inline-block;
+  margin:10px;
+  padding:12px 20px;
+  background:#4caf50;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+}
+footer{
+  text-align:center;
+  padding:20px;
+  background:#e8e2d8;
+  font-size:14px;
+}
+
+/* Floating WhatsApp Order Button */
+.whatsapp-order{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25d366;
+  color:white;
+  padding:14px 20px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:500;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Ghalib Ki Baithak Cafe Logo">
+  <h1>Ghalib Ki Baithak Cafe</h1>
+  <p>غالب کی بیٹھک — جہاں ذائقہ اور ادب ملتے ہیں</p>
+</header>
+
+<section>
+  <h2>Our Mehfil</h2>
+  <p style="text-align:center;">
+    A light café with old literary fusion — soulful food, tea & conversations.
+    <br><span class="urdu">یہاں ذائقہ بھی ہے اور غالب بھی</span>
+  </p>
+</section>
+
+<section>
+  <h2>Menu | مینو</h2>
+  <div class="menu">
+    <div class="menu-item">Biryani<div class="urdu">بریانی</div></div>
+    <div class="menu-item">Pulao<div class="urdu">پلاؤ</div></div>
+    <div class="menu-item">Chicken Chowmein<div class="urdu">چکن چاؤمین</div></div>
+    <div class="menu-item">Karahi<div class="urdu">کڑاہی</div></div>
+    <div class="menu-item">Ghalib Tea<div class="urdu">غالب چائے</div></div>
+    <div class="menu-item">Fries<div class="urdu">فرائز</div></div>
+    <div class="menu-item">Paratha<div class="urdu">پراٹھا</div></div>
+    <div class="menu-item">Dodo<div class="urdu">ڈوڈو</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Table Booking | میز بکنگ</h2>
+  <form class="booking-form" onsubmit="sendBooking(); return false;">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="date" id="date" required>
+    <input type="time" id="time" required>
+    <input type="number" id="guests" placeholder="Number of Guests" required>
+    <button type="submit">Book Table on WhatsApp</button>
+    <p class="urdu" style="text-align:center;margin-top:10px;">اپنی میز بک کروائیں</p>
+  </form>
+</section>
+
+<section class="contact">
+  <h2>Contact Us | رابطہ</h2>
+  <p><strong>📍 Address:</strong> Jutial, Gilgit, Pakistan</p>
+  <p><strong>📧 Email:</strong> faheem123.hoper@gmail.com</p>
+  <a href="https://wa.me/923110115803">WhatsApp 1</a>
+  <a href="https://wa.me/923109374950">WhatsApp 2</a>
+</section>
+
+<footer>
+  © 2026 Ghalib Ki Baithak Cafe — All Rights Reserved
+</footer>
+
+<!-- Floating Order Button -->
+<a class="whatsapp-order"
+   href="https://wa.me/923110115803?text=Hello%20I%20want%20to%20place%20an%20order%20from%20Ghalib%20Ki%20Baithak%20Cafe"
+   target="_blank">
+  Order on WhatsApp
+</a>
+
+<script>
+function sendBooking(){
+  var name = document.getElementById("name").value;
+  var date = document.getElementById("date").value;
+  var time = document.getElementById("time").value;
+  var guests = document.getElementById("guests").value;
+
+  var message =
+    "Table Booking Request:%0A" +
+    "Name: " + name + "%0A" +
+    "Date: " + date + "%0A" +
+    "Time: " + time + "%0A" +
+    "Guests: " + guests;
+
+  window.open("https://wa.me/923110115803?text=" + message, "_blank");
+}
+</script>
+
+</body>
+</html>
